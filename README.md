@@ -64,19 +64,162 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Shazam is Apple's music recognition service that identifies songs from audio fingerprints. Originally launched in 2002 and acquired by Apple in 2018, Shazam processes over 1 billion song identifications per month. Developer access is available via Apple's ShazamKit framework (iOS, macOS, tvOS, visionOS, watchOS, Android) and a third-party REST API on RapidAPI.
+Shazam is Apple's music recognition service that identifies songs from audio fingerprints. The Shazam API provides song recognition, music charts, and artist and track metadata retrieval. Originally launched in 2002 and acquired by Apple in 2018, Shazam processes over 1 billion song identifications per month. Official developer access is available via Apple's ShazamKit framework for iOS, macOS, tvOS, visionOS, watchOS, and Android. A third-party REST API is also available through RapidAPI for song detection, chart data, and artist lookups.
 
-**Human URL:** https://www.shazam.com  
-**Developer URL:** https://developer.apple.com/shazamkit/
+**Areas:** Music · Audio Recognition · Song Identification · Charts · Artists · Tracks · Fingerprinting · Audio
 
-## APIs
+## Shazam on APIs.io
 
-- **ShazamKit** - Apple's official SDK for music recognition; no per-request charges with Apple Developer Program membership ($99/year)
-- **Shazam REST API (RapidAPI)** - Third-party wrapper providing song detection, charts, artist metadata via REST; tiered plans from $24.99/month
+Everything profiled for Shazam is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shazam/](https://apis.io/providers/shazam/)** — or go straight to one of the APIs or properties below.
 
-## Resources
+### APIs (7)
 
-- [Plans and Pricing](plans/shazam-plans-pricing.yml)
-- [Rate Limits](rate-limits/shazam-rate-limits.yml)
-- [FinOps Profile](finops/shazam-finops.yml)
-- [APIs.json](apis.yml)
+- [ShazamKit](https://apis.io/apis/shazam/shazamkit/) — ShazamKit is Apple's official framework for integrating Shazam music recognition into iOS, macOS, tvOS, visionOS, watchOS, and Android applications. It…
+- [Shazam Albums API](https://apis.io/apis/shazam/shazam-albums-api/) — Album metadata
+- [Shazam Artists API](https://apis.io/apis/shazam/shazam-artists-api/) — Artist profiles and albums
+- [Shazam Charts API](https://apis.io/apis/shazam/shazam-charts-api/) — Music charts by country, city, and genre
+- [Shazam Recognition API](https://apis.io/apis/shazam/shazam-recognition-api/) — Audio fingerprint recognition against the Shazam catalog
+- [Shazam Search API](https://apis.io/apis/shazam/shazam-search-api/) — Full-text search across Shazam's track and artist catalog
+- [Shazam Tracks API](https://apis.io/apis/shazam/shazam-tracks-api/) — Track metadata, related tracks, and listening counters
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Shazam Agentic Access](https://apis.io/agentic-access/shazam/shazam-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Shazam Recognize Request](https://apis.io/schemas/shazam/shazam-recognize-request/)
+- [Shazam Track](https://apis.io/schemas/shazam/shazam-track/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Shazam Context](https://apis.io/jsonld/shazam/shazam-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Shazam API Vocabulary](https://apis.io/vocabularies/shazam/shazam-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Recognize Response](https://apis.io/examples/shazam/recognize-response/)
+- [Track Search Response](https://apis.io/examples/shazam/track-search-response/)
+
+#### Collections (6)
+
+Postman and Open Collection request collections.
+
+- [Shazam REST Albums API](https://apis.io/collections/shazam/open-shazam-albums-api/)
+- [Shazam REST Albums Artists API](https://apis.io/collections/shazam/open-shazam-artists-api/)
+- [Shazam REST Albums Charts API](https://apis.io/collections/shazam/open-shazam-charts-api/)
+- [Shazam REST Albums Recognition API](https://apis.io/collections/shazam/open-shazam-recognition-api/)
+- [Shazam REST Albums Search API](https://apis.io/collections/shazam/open-shazam-search-api/)
+- [Shazam REST Albums Tracks API](https://apis.io/collections/shazam/open-shazam-tracks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Shazam — jsonschema rules](https://apis.io/rules/shazam/shazam-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Shazam Authentication](https://apis.io/security/shazam/shazam-authentication/)
+- [Shazam Domain Security](https://apis.io/security/shazam/shazam-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Shazam Plans Pricing](https://apis.io/plans/shazam/shazam-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Shazam Rate Limits](https://apis.io/rate-limits/shazam/shazam-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Shazam Finops](https://apis.io/finops/shazam/shazam-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.shazam.com)
+- [Terms of service](https://www.apple.com/legal/internet-services/terms/site.html)
+- [Privacy policy](https://www.apple.com/legal/privacy/)
+- [GitHub](https://github.com/shazamio)
+
+## API Evangelist rating
+
+**Kin Score 38.7** — thin · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.2 |
+| Contract governance | 9.8 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 39.5 |
+
+**Agent readiness 20.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shazam/](https://apis.io/providers/shazam/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Shazam: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/shazam/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
