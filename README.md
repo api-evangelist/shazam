@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Shazam is Apple's music recognition service that identifies songs from audio fingerprints. The Shazam API provides song recognition, music charts, and artist and track metadata retrieval. Originally launched in 2002 and acquired by Apple in 2018, Shazam processes over 1 billion song identifications per month. Official developer access is available via Apple's ShazamKit framework for iOS, macOS, tvOS, visionOS, watchOS, and Android. A third-party REST API is also available through RapidAPI for song detection, chart data, and artist lookups.
+Shazam, owned by Apple, offers a music recognition service that lets users identify songs playing around them by capturing short audio snippets. The platform provides access to song identification, detailed track metadata, artist information, lyrics, and music charts. It powers the popular Shazam app and integrates with Apple Music, enabling users to discover new music, explore popular charts, and save identified tracks to their libraries. The API supports developers in building music‑discovery experiences and accessing a vast catalog of songs and related data.red by Apple in 2018, Shazam processes over 1 billion song identifications per month. Official developer access is available via Apple's ShazamKit framework for iOS, macOS, tvOS, visionOS, watchOS, and Android. A third-party REST API is also available through RapidAPI for song detection, chart data, and artist lookups.
 
 **Areas:** Music · Audio Recognition · Song Identification · Charts · Artists · Tracks · Fingerprinting · Audio
 
@@ -92,12 +92,22 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Shazam Agentic Access](https://apis.io/agentic-access/shazam/shazam-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
+- [Album](https://apis.io/schemas/shazam/shazam-album/)
+- [AlbumsResponse](https://apis.io/schemas/shazam/shazam-albums-response/)
+- [Artist](https://apis.io/schemas/shazam/shazam-artist/)
+- [ArtistSearchResponse](https://apis.io/schemas/shazam/shazam-artist-search-response/)
+- [ListeningCounterResponse](https://apis.io/schemas/shazam/shazam-listening-counter-response/)
+- [LocationsResponse](https://apis.io/schemas/shazam/shazam-locations-response/)
+- [PlaylistTracksResponse](https://apis.io/schemas/shazam/shazam-playlist-tracks-response/)
 - [Shazam Recognize Request](https://apis.io/schemas/shazam/shazam-recognize-request/)
+- [RecognizeResponse](https://apis.io/schemas/shazam/shazam-recognize-response/)
+- [RelatedTracksResponse](https://apis.io/schemas/shazam/shazam-related-tracks-response/)
 - [Shazam Track](https://apis.io/schemas/shazam/shazam-track/)
+- [TrackSearchResponse](https://apis.io/schemas/shazam/shazam-track-search-response/)
 
 #### JSON-LD (1)
 
@@ -129,11 +139,18 @@ Postman and Open Collection request collections.
 - [Shazam REST Albums Search API](https://apis.io/collections/shazam/open-shazam-search-api/)
 - [Shazam REST Albums Tracks API](https://apis.io/collections/shazam/open-shazam-tracks-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Shazam Charts Api Certification Overlay](https://apis.io/overlays/shazam/shazam-charts-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Shazam — jsonschema rules](https://apis.io/rules/shazam/shazam-jsonschema-spectral-rules/)
+- [Shazam API Rules](https://apis.io/rules/shazam/shazam-rules/)
 
 #### Security (2)
 
@@ -171,18 +188,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.7** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.2 |
+| Discoverability | 73.2 |
+| Contract quality | 60.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 39.5 |
+| Access clarity | 31.9 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -193,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -207,8 +224,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shazam/](https://apis.io/providers/shazam/).
 
